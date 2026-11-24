@@ -355,6 +355,25 @@ FEATURES ↓
 */
 
 #features {
+  padding: 20px; /* Background color for the section */
+}
+
+.feature-container {
+  display: flex; /* Enables Flexbox layout */
+  justify-content: space-around; /* Space out the feature boxes */
+  flex-wrap: wrap; /* Allows wrapping on smaller screens */
+}
+
+.feature {
+  flex: 1; /* Allows each feature to take equal space */
+  margin: 10px;
+  padding: 20px;
+  border: 1px; /* Border for each feature */
+  border-radius: 8px; /* Rounded corners */
+  text-align: center; /* Center text */
+}
+
+#features {
   position: relative;
 }
 
