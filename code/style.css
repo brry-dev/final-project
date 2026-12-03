@@ -354,6 +354,18 @@ FEATURES ↓
 
 */
 
+.features {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin-top: 40px;
+}
+
+.feature {
+  flex: 0 0 calc((100% - 48px) / 3); /* three columns */
+  box-sizing: border-box;
+}
+
 #features {
   padding: 20px; /* Background color for the section */
 }
@@ -527,5 +539,11 @@ MOBILE RESPONSIVENESS ↓
   }
   .main {
     margin-bottom: 80px;
+  }
+
+  @media (max-width: 700px) {
+    .feature {
+      flex-basis: 100%;
+    }
   }
 }
